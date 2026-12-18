@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Rengga Herlangga 👋
 
-<!--
-**renggaherlangga/renggaherlangga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Software Engineer** with 8+ years of experience building web, mobile, and backend applications. Currently working on F&B products at ESB, developing point-of-sale (POS) apps, merchant dashboards, and backend services/API integrations.
 
-Here are some ideas to get you started:
+### Tech Stack
+- **Backend:** Go, PHP (Yii2), REST API
+- **Frontend:** Angular, TypeScript, Vue.js, HTML, CSS
+- **Mobile:** Flutter, Dart
+- **Database:** MySQL, SQL Server, SQLite
+- **Other:** Unit Testing, Third-Party Integration, Sentry, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Connect with Me
+- **Portfolio:** [rengga-herlangga.vercel.app](https://rengga-herlangga.vercel.app/)
+- **LinkedIn:** [linkedin.com/in/renggaherlangga](https://www.linkedin.com/in/renggaherlangga)
+- **Email:** renggaherlangga10@gmail.com
+
+Always open to connecting with engineers and teams working on interesting backend and full-stack challenges.
